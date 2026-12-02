@@ -59,19 +59,28 @@
         "topic": "C#",
         "derogatory": [
             "using a shitty programming language",
-            "not using Java"
+            "not using Kotlin"
         ],
         "alternative": [
-            "am not very familiar with it but it probably sucks.  I prefer Java"
+            "am not very familiar with it but it probably sucks.  I prefer Kotlin"
         ]
     },
     "haloeasy": {
-        "topic": "Playing Halo on a difficulty below Legendary",
+        "topic": "playing Halo on a difficulty below Legendary",
         "derogatory": [
             "playing on easy mode"
         ],
         "alternative": [
             "solo LASO all day, every day"
+        ]
+    },
+    "seed": {
+        "topic": "gundam anime",
+        "derogatory": [
+            "enjoying Mobile Suit Gundam SEED"
+        ],
+        "alternative": [
+            "Mobile Suit Gundam: Iron-Blooded Orphans"
         ]
     }
 }
